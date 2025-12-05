@@ -40,7 +40,7 @@ MAX_IMAGE_WIDTH = 1920  # Ancho máximo antes de redimensionar
 MAX_IMAGE_HEIGHT = 1080  # Alto máximo antes de redimensionar
 
 # API Key básica para seguridad 
-API_KEY = os.environ.get('API_KEY', 'Jhonell042799*')
+API_KEY = os.environ.get('API_KEY', 'TU API KEY')
 ENABLE_API_KEY = os.environ.get('ENABLE_API_KEY', 'true').lower() == 'true'
 
 # Rate limiting básico (requests por minuto por IP)
