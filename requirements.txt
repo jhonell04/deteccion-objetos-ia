@@ -1,0 +1,14 @@
+# ========================================
+# API de Detección de Amenazas con IA
+# ========================================
+
+Flask==3.0.0
+gunicorn==21.2.0
+
+# IMPORTANTE: Quitamos la versión fija para que baje la última (8.3.x)
+# Esto soluciona el error de carga del modelo.
+ultralytics
+
+# Librerías de soporte
+opencv-python-headless>=4.8.0
+numpy>=1.22.2,<2.0.0
